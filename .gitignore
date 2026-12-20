@@ -1,0 +1,15 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 临时文件与运行日志
+tests/dev_server*.log
+*.tmp
+*.tmp-*
+.pytest_cache/
+Thumbs.db
+.DS_Store
+
+# 桌面客户端本地设置（不随仓库分发）
+.dochub/

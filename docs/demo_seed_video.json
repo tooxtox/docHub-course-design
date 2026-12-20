@@ -1,0 +1,53 @@
+{
+  "base": "http://127.0.0.1:8697",
+  "password": "DocHub@2026",
+  "users": {
+    "zhangwei": {
+      "username": "zhangwei",
+      "display_name": "张伟",
+      "id": 1
+    },
+    "lina": {
+      "username": "lina",
+      "display_name": "李娜",
+      "id": 2
+    },
+    "wangqiang": {
+      "username": "wangqiang",
+      "display_name": "王强",
+      "id": 3
+    },
+    "chenjing": {
+      "username": "chenjing",
+      "display_name": "陈静",
+      "id": 4
+    }
+  },
+  "org_id": 1,
+  "repo_course_design": {
+    "id": 1,
+    "head_v1": "2702207e15e094f1c30bf1e7e2af1df1434f0d30",
+    "head_v2": "8358b68622e0283499a124dbdf1aca98f345db2d",
+    "merge_sha": "1da350d3c47d1cc29278404f20a3941783f91b31",
+    "prs": {
+      "merged": 1,
+      "open_mergeable": 2,
+      "open_conflict": 3,
+      "closed": 4
+    }
+  },
+  "repo_course_notes": {
+    "id": 2
+  },
+  "repo_thesis": {
+    "id": 3
+  },
+  "repo_trash": {
+    "id": 4
+  },
+  "shares": {
+    "repo_read": "-OLQ0aeIjGtR0VHLZcPuuQ",
+    "file_download": "kkAhm2tuiUeozgtHOxASRA"
+  },
+  "backup": "backup-20261220-080316.zip"
+}
